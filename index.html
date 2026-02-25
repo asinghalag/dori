@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>DORI — Contemporary Indian Clothing</title>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">DORI</a>
+      <nav class="menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="new.html">New Arrival</a>
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="iconbtn" onclick="location.href='shop.html'" aria-label="Search">
+        🔍
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="heroCard">
+        <div class="heroImg">
+          <img src="assets/img/Instagram/Instagram (3).JPEG" alt="DORI hero" onerror="this.src='assets/img/placeholder.jpg'">
+        </div>
+        <div class="heroOverlay"></div>
+
+        <div class="heroContent">
+          <div class="kicker">Celebrate Heritage</div> 
+          <h1 class="heroTitle">YOUR<br/>STYLE <span>STARTS</span><br/>HERE</h1>
+          <p class="heroSub">Discover DORI’s handcrafted elegance — bridging timeless traditions with modern living.</p>
+          <div class="heroActions">
+            <a class="btn" href="new.html">Shop New Arrival</a>
+            <a class="btn secondary" href="shop.html">Explore All</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="section">
+    <div class="container">
+      <div class="sectionHead">
+        <div>
+          <h2>Featured collections</h2>
+          <p class="small">Browse by intent.</p>
+        </div>
+      </div>
+
+      <div class="grid cols3">
+        <a class="card tile" href="women.html">
+          <img src="assets/img/products/2/B (6).jpg" alt="Women" onerror="this.src='assets/img/placeholder.jpg'">
+          <div class="tileLabel">
+            <b>Women</b>
+            <span class="small">Drapes, sets, essentials →</span>
+          </div>
+        </a>
+
+        <a class="card tile" href="men.html">
+          <img src="assets/img/products/3/C (7).jpg" alt="Men" onerror="this.src='assets/img/placeholder.jpg'">
+          <div class="tileLabel">
+            <b>Men</b>
+            <span class="small">Kurtas & layers →</span>
+          </div>
+        </a>
+
+        <a class="card tile" href="new.html">
+          <img src="assets/img/products/5/E (1).jpg" alt="New Arrival" onerror="this.src='assets/img/placeholder.jpg'">
+          <div class="tileLabel">
+            <b>New Arrival</b>
+            <span class="small">Fresh drops →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section beige">
+    <div class="container">
+      <div class="sectionHead">
+        <div>
+          <h2>Popular products</h2>
+          <p class="small">Edit these in <b>assets/js/products.js</b>.</p>
+        </div>
+        <a class="btn secondary" href="shop.html">View all</a>
+      </div>
+
+      <div class="grid cols4" data-grid></div>
+
+      <div style="height:18px"></div>
+
+      <div class="banner">
+        <img src="assets/img/products/2/B (2).jpg" alt="Banner" onerror="this.src='assets/img/placeholder.jpg'">
+        <div class="bannerBox">
+          <div class="kicker">Collection</div>
+          <h3>Chikankari Specials</h3>
+          <p class="small">Light layers, soft textures, neutral tones.</p>
+          <a class="btn" href="shop.html">Explore</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section">
+    <div class="container">
+      <div class="sectionHead" style="justify-content:center;text-align:center">
+        <div>
+          <h2>What customers say</h2>
+          <p class="small">Real words from our community.</p>
+        </div>
+      </div>
+
+      <div class="grid cols3 testimonials">
+        <div class="quoteCard">
+          <p class="quoteText">“Absolutely in love with the quality. The fabric feels luxurious and the fit was perfect.”</p>
+          <div class="quoteName">— Riya S.</div>
+        </div>
+        <!-- <div class="quoteCard">
+          <p class="quoteText">“Fast delivery and amazing support. They helped me customize a kurta for a family function.”</p>
+          <div class="quoteName">— Ankit P.</div>
+        </div> -->
+        <div class="quoteCard">
+          <p class="quoteText">“Beautiful fabrics and unique designs. Love that DORI supports local craftsmanship.”</p>
+          <div class="quoteName">— Rakhi B.</div>
+        </div>
+        <div class="quoteCard">
+          <p class="quoteText">“The drape and finishing are premium. Photos don’t do it justice.”</p>
+          <div class="quoteName">— Meera D.</div>
+        </div>
+        <div class="quoteCard">
+          <p class="quoteText">“Minimal, elegant, and so comfortable. Became my go-to festive outfit.”</p>
+          <div class="quoteName">— Meena K.</div>
+        </div>
+        <!-- <div class="quoteCard">
+          <p class="quoteText">“Great styling advice and quick responses. Loved the overall experience.”</p>
+          <div class="quoteName">— Aanya R.</div>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+  <section class="section beige2">
+    <div class="container">
+      <div class="sectionHead" style="justify-content:center;text-align:center">
+        <div>
+          <h2>Join our WhatsApp community</h2>
+          <p class="small">Get early access to new drops, restocks, and limited pieces.</p>
+        </div>
+      </div>
+
+      <div class="card" style="padding:22px">
+        <!-- Static-friendly: works on Netlify forms; also fine as plain HTML elsewhere -->
+        <form name="dori-whatsapp" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="dori-whatsapp"/>
+          <div class="formRow">
+            <input class="input" type="text" name="name" placeholder="Name (optional)"/>
+            <input class="input" type="email" name="email" placeholder="Email address (optional)"/>
+            <input class="input" type="tel" name="phone" placeholder="WhatsApp number" required/>
+            <button class="btn" type="submit">Join</button>
+          </div>
+          <p class="help">Prefer instant join? Use our invite link: <a class="inlineLink" href="#" target="_blank" rel="noopener">Open WhatsApp ↗</a> (replace # with your group link).</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="igHead">
+        <div>
+          <h2>Follow us on Instagram</h2>
+          <p class="small">@thedori_nagpur — drops, styling, behind-the-scenes.</p>
+        </div>
+        <a class="btn secondary" href="https://www.instagram.com/thedori_nagpur" target="_blank" rel="noopener">Visit Instagram</a>
+      </div>
+
+      <div class="igGrid">
+        <!-- Replace these images with your own Instagram-style tiles -->
+        <a class="igTile" href="https://www.instagram.com/thedori_nagpur" target="_blank" rel="noopener"><img src="assets/img/instagram/Instagram (1).JPEG" alt="Instagram tile" onerror="this.src='assets/img/placeholder.jpg'"></a>
+        <a class="igTile" href="https://www.instagram.com/thedori_nagpur" target="_blank" rel="noopener"><img src="assets/img/instagram/Instagram (6).JPEG" alt="Instagram tile" onerror="this.src='assets/img/placeholder.jpg'"></a>
+        <a class="igTile" href="https://www.instagram.com/thedori_nagpur" target="_blank" rel="noopener"><img src="assets/img/instagram/Instagram (4).JPEG" alt="Instagram tile" onerror="this.src='assets/img/placeholder.jpg'"></a>
+        <a class="igTile" href="https://www.instagram.com/thedori_nagpur" target="_blank" rel="noopener"><img src="assets/img/instagram/Instagram (5).JPEG" alt="Instagram tile" onerror="this.src='assets/img/placeholder.jpg'"></a>
+        <a class="igTile" href="https://www.instagram.com/thedori_nagpur" target="_blank" rel="noopener"><img src="assets/img/instagram/Instagram (2).JPEG" alt="Instagram tile"></a>
+      </div>
+    </div>
+  </section>
+<footer class="footer">
+    <div class="container footerGrid">
+      <div>
+        <div class="brand" style="font-size:20px">DORI</div>
+        <p class="small" style="margin:10px 0 0">Contemporary Indian clothing for men and women.</p>
+      </div>
+      <div>
+        <div class="kicker">Quick links</div>
+        <div class="small" style="margin-top:10px;display:grid;gap:8px">
+          <a href="new.html">New Arrival</a>
+          <a href="men.html">Men</a>
+          <a href="women.html">Women</a>
+          <a href="shop.html">Shop</a>
+        </div>
+      </div>
+      <div>
+        <div class="kicker">Support</div>
+        <div class="small" style="margin-top:10px;display:grid;gap:8px">
+          <a href="contact.html">Contact</a>
+          <a href="https://www.instagram.com/thedori_nagpur">Instagram</a>
+          <span>© <span data-year></span> DORI</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    // show first 8 on homepage
+    document.addEventListener("DOMContentLoaded", () => {
+      const items = (window.DORI_PRODUCTS || []).slice(0, 8);
+      window.renderGrid?.("[data-grid]", items);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Shop — DORI</title>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body data-page="shop">
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">DORI</a>
+      <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="new.html">New Arrival</a>
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="iconbtn" onclick="document.querySelector('[data-search]')?.focus()" aria-label="Search">🔍</button>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="sectionHead">
+      <div>
+        <h2>Shop</h2>
+        <p class="small">Browse everything, filter by category.</p>
+      </div>
+      <input class="search" placeholder="Search products..." data-search>
+    </div>
+
+    <div class="filters" data-filters></div>
+    <div style="height:14px"></div>
+    <div class="grid cols4" data-grid></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container small">© <span data-year></span> DORI</div>
+  </footer>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
