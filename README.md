@@ -1,5 +1,7 @@
 # DORI | Product Catalog
 
+[GitHub Pages deployment](https://asinghalag.github.io/dori/)
+
 A static fashion catalog built with HTML, CSS and vanilla JavaScript. The interface supports browsing collections, viewing product details and exploring available colors and sizes. It is designed around a brand catalog and customer enquiries.
 
 ## Experience
